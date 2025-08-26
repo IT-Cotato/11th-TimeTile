@@ -1,0 +1,8 @@
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/IT-Cotato/11th-TimeTile-FE.git
+	branch = develop
+[submodule "backend"]
+	path = backend
+	url = https://github.com/IT-Cotato/11th-TimeTile-BE.git
+	branch = develop
